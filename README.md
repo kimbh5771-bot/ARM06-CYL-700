@@ -4,6 +4,22 @@
 
 ![ARM06 CYL 700 기구 배치](ARM06_CYL_700.png)
 
+## 3D 시뮬레이터
+
+[시뮬레이터 ZIP 다운로드](https://github.com/kimbh5771-bot/ARM06-CYL-700/raw/refs/heads/main/ARM06_700_Simulator.zip)
+
+압축을 풀고 `ARM06_700.html`을 WebGL 지원 브라우저에서 엽니다. 별도 설치나 인터넷 연결은 필요하지 않습니다.
+
+- **목표점 이동**에서 높이 Z를 정하고 화면을 클릭하거나 X·Y·Z 좌표를 입력합니다. 기준점을 집게 끝 또는 장착면 중심으로 선택할 수 있습니다.
+- **내부 보기**에서 관절을 클릭하면 모터와 엔코더, 감속기를 확대합니다. **전원부**에서 R04 PCB와 24 V 전원, 5 V 변환기를 볼 수 있습니다.
+- **시연**으로 그리퍼 동작을 확인하거나 여섯 관절과 집게 간격을 직접 조절합니다.
+
+기존 치수로 재구성한 시각화입니다. 전원부, 배선, 내부 부품과 그리퍼는 예시이며 실제 장비를 제어하지 않습니다. 충돌·하중·안전성을 검증한 제작 도면으로 사용할 수 없습니다.
+
+브라우저의 외부 연결과 스크립트 실행을 제한하도록 설정했습니다. 내장 Three.js에는 파일 내 MIT 라이선스가 적용됩니다.
+
+ZIP의 SHA-256은 `8df2fce2761129c8d16ceed95cdb78f3cd6885dee55e27574d629d270b7b22c8`입니다. Windows PowerShell에서 `Get-FileHash .\ARM06_700_Simulator.zip -Algorithm SHA256`으로 비교할 수 있습니다.
+
 ## 설계 자료
 
 [부품 ZIP 다운로드](https://github.com/kimbh5771-bot/ARM06-CYL-700/raw/refs/heads/main/ARM06_CYL_700_Parts.zip) · [부품 목록](BOM.csv) · [사용 허락 요청](https://github.com/kimbh5771-bot/ARM06-CYL-700/issues/new)
